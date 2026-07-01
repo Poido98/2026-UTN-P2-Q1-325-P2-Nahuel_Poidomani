@@ -1,0 +1,2 @@
+==== REPORTE DE PRESTAMOS ACTIVOS ====
+Fecha y hora: 2026-06-30T20:56:38.227713100Cantidad de socios: 2Cantidad de libros: 2Cantidad de prestamos activos: Prestamo[ID=1, Socio=nahuel poidomani, Libro=el señor de los anillos, Fecha prestamo=2026-06-30, Estado=Activo]==============================================
